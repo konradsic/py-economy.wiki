@@ -9,6 +9,7 @@ A simple to use economy module
 * Getting started
 * Installing the module
 * First steps
+* Feature documentation
 
 ## The wiki covers/contains
 * Easy to read pages
