@@ -1,7 +1,7 @@
 # Installing the module
 **Python 3.8 or higher is required**
 ## Windows
-* Open the Command Prompt or any other console window.
+* Open the Terminal or any other console window.
 * Type the following:
 ```shell
 pip install pyeconomy
